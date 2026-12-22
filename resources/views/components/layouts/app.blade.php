@@ -8,6 +8,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="min-h-screen bg-linear-to-br from-base via-raised to-link font-sans text-snow antialiased">
+    
 <div class="flex min-h-screen flex-col gap-4 p-3.5 lg:flex-row">
 
     <aside class="flex w-full shrink-0 flex-col gap-1 px-1.5 py-3.5 lg:w-[232px]">

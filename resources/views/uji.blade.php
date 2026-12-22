@@ -26,4 +26,7 @@
         <input class="well h-11 min-w-60 px-4 text-sm outline-none" placeholder="Kolom isian tenggelam">
         <button class="h-11 rounded-full bg-linear-to-br from-pink-400 to-pink-500 px-6 text-sm font-bold text-ink shadow-card">+ Item baru</button>
     </div>
+        <div class="mt-6">
+        <livewire:uji-hitung />
+    </div>
 </x-layouts.app>
