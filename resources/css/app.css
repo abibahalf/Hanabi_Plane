@@ -7,3 +7,43 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+
+@theme {
+  /* Navy dari palet awal */
+  --color-ink: #111522;
+  --color-base: #1e263b;
+  --color-raised: #303d59;
+  --color-muted: #536684;
+  --color-soft: #98a9c4;
+  --color-snow: #dce3ef;
+
+  /* Aksen dari tiga palet tambahan */
+  --color-pink-400: #ff8cc0;
+  --color-pink-500: #ff5ca8;
+  --color-pink-200: #ffa6d0;
+  --color-teal-600: #14a085;
+  --color-teal-500: #2ec7a4;
+  --color-teal-300: #6de7c1;
+  --color-sky-500: #3c8fe0;
+  --color-sky-400: #78c6ff;
+  --color-sky-300: #9dd7ff;
+
+  /* Permukaan terang untuk panel utama */
+  --color-panel: #eaf7ff;
+  --color-card: #f5fbff;
+  --color-line: #d3e8f7;
+  --color-link: #3c6ec4;
+
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+
+  --shadow-card: 8px 8px 20px rgb(120 170 225 / 0.28), -6px -6px 16px #ffffff;
+  --shadow-well: inset 4px 4px 9px rgb(120 170 225 / 0.3), inset -4px -4px 9px #ffffff;
+  --shadow-panel: 0 20px 50px rgb(5 10 25 / 0.45);
+}
+
+@layer components {
+  .card { @apply rounded-[22px] bg-card shadow-card; }
+  .well { @apply rounded-2xl bg-panel shadow-well; }
+}
